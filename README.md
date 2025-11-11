@@ -1,7 +1,6 @@
 # 🚀 API de Gerenciamento de Tarefas (To-Do List)
 
-![Status](https://img.shields.io/badge/status-em%20desenvolvimento-blue)
-![Java](https://img.shields.io/badge/Java-17%2B-blue?logo=java)
+![Java](https://img.shields.io/badge/Java-21%2B-blue?logo=java)
 ![Spring](https://img.shields.io/badge/Spring%20Boot-3.x.x-green?logo=spring)
 ![Docker](https://img.shields.io/badge/Docker-blue?logo=docker)
 
